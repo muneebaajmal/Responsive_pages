@@ -1,0 +1,141 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/output.css">
+    <title>Signup page</title>
+</head>
+<body>
+    <div class="flex justify-center items-center">
+        <h1 class="text-8xl bg-amber-500">Welcome back</h1>
+        <p class="bg-amber-700">Login to your account to continue</p>
+        <form>
+           <label>Email</label> 
+            <br>
+            <input type="email" placeholder="Enter your email">
+            <br>
+           <label>password</label> 
+           <br>
+           <input type="password" placeholder="Enter your password">
+           <p class="text-blue-500">Forget password?</p>
+
+        </form>
+    </div>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+<div class="bg-white w-[430px] rounded-2xl shadow-xl p-10">
+
+    <!-- Logo -->
+    <div class="flex justify-center">
+        <div class="w-16 h-16 rounded-xl bg-violet-100 flex justify-center items-center">
+            <i class="fa-solid fa-a text-3xl text-violet-700"></i>
+        </div>
+    </div>
+
+    <!-- Heading -->
+    <h1 class="text-4xl font-bold text-center mt-6">
+        Welcome back
+    </h1>
+
+    <p class="text-center text-gray-500 mt-2 mb-8">
+        Login to your account to continue
+    </p>
+
+    <!-- Email -->
+    <label class="font-semibold">
+        Email
+    </label>
+
+    <div class="flex items-center border rounded-lg px-4 py-3 mt-2">
+        <i class="fa-solid fa-envelope text-gray-400"></i>
+
+        <input
+        type="email"
+        placeholder="Enter your email"
+        class="w-full outline-none ml-3">
+    </div>
+
+    <!-- Password -->
+
+    <label class="font-semibold block mt-6">
+        Password
+    </label>
+
+    <div class="flex items-center border rounded-lg px-4 py-3 mt-2">
+
+        <i class="fa-solid fa-lock text-gray-400"></i>
+
+        <input
+        type="password"
+        placeholder="Enter your password"
+        class="w-full outline-none ml-3">
+
+        <i class="fa-regular fa-eye text-gray-400 cursor-pointer"></i>
+
+    </div>
+
+    <div class="text-right mt-3">
+        <a href="forgot-password.html"
+        class="text-violet-600 font-medium hover:underline">
+            Forgot password?
+        </a>
+    </div>
+
+    <!-- Button -->
+
+    <button
+    class="w-full mt-8 py-3 rounded-lg text-white text-lg font-semibold bg-gradient-to-r from-violet-600 to-purple-600 hover:opacity-90">
+
+        Login
+
+    </button>
+
+    <!-- Divider -->
+
+    <div class="flex items-center my-8">
+
+        <hr class="flex-1">
+
+        <span class="mx-4 text-gray-500">
+            or
+        </span>
+
+        <hr class="flex-1">
+
+    </div>
+
+    <!-- Bottom -->
+
+    <p class="text-center text-gray-600">
+
+        Don't have an account?
+
+        <a href="signup.html"
+        class="text-violet-600 font-semibold hover:underline">
+
+            Sign up
+
+        </a>
+
+    </p>
+
+</div>
+
+</body>
+</html>
