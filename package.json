@@ -6,12 +6,16 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muneebaajmal/Responsive_pages.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "dependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "tailwindcss": "^4.3.3"
-  }
+  "bugs": {
+    "url": "https://github.com/muneebaajmal/Responsive_pages/issues"
+  },
+  "homepage": "https://github.com/muneebaajmal/Responsive_pages#readme"
 }
